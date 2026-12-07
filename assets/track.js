@@ -1,4 +1,4 @@
-// Fitza 방문·클릭 통계 (GoatCounter 이벤트)
+// Vody 방문·클릭 통계 (GoatCounter 이벤트)
 (function () {
   var sent = {};
   function count(path, title, once) {
